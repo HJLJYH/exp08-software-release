@@ -1,0 +1,13 @@
+name: exp08 CI (test.sh)
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Syntax, build and functional checks
+        run: bash test.sh
