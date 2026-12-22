@@ -11,7 +11,7 @@
 
 static void print_version(void)
 {
-    printf("Author: x202402640144 | Version: %s\n", APP_VERSION);
+    printf("Author: x2099000000 | Version: %s\n", APP_VERSION);
 }
 
 int main(int argc, char *argv[])
