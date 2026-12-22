@@ -60,5 +60,7 @@ int main(int argc, char *argv[])
     printf("Count: %zu\n", result.count);
     printf("Sum: %lld\n", result.total);
     printf("Average: %.2f\n", result.average);
+    printf("Max: %d\n", result.max);
+    printf("Min: %d\n", result.min);
     return EXIT_SUCCESS;
 }

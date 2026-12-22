@@ -7,6 +7,8 @@ typedef struct {
     size_t count;
     long long total;
     double average;
+    int max;
+    int min;
 } SumStats;
 
 SumStats sumcalc(const int numbers[], size_t count);
