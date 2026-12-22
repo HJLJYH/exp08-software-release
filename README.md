@@ -13,8 +13,9 @@ Linux 发布包构建、SHA256 完整性校验与基于软链接的版本切换�
 
 ## 当前版本
 
-当前版本：v1.0
+当前版本：v1.1
 
 ## CHANGELOG
 
 - v1.0：初始发布版本，支持个数/Sum/Average 统计与 --version 版本输出
+- v1.1: add Max/Min statistics, bump VERSION
